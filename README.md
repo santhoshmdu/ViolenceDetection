@@ -2,8 +2,8 @@
 
 <div align="center">
 
-![Accuracy](https://img.shields.io/badge/Accuracy-96%25-00ff00?style=for-the-badge&labelColor=000)
-![Precision](https://img.shields.io/badge/Precision-98%25-00d9ff?style=for-the-badge&labelColor=000)
+![Accuracy](https://img.shields.io/badge/Accuracy-96.5%25-00ff00?style=for-the-badge&labelColor=000)
+[![Paper](https://img.shields.io/badge/Paper-CRC_Press_2025-00d9ff?style=for-the-badge&labelColor=000)](https://doi.org/10.1201/9781003682325-60)
 ![Status](https://img.shields.io/badge/Status-Production_Ready-ffd700?style=for-the-badge&labelColor=000)
 
 **Deep Learning-based Video Anomaly Detection for Security Surveillance**
@@ -21,11 +21,11 @@
 
 ## 🎯 Overview
 
-Real-time violence detection system using **X3D (eXtended Xception 3D)** spatiotemporal model. Analyzes video streams to identify anomalous behaviors with **96% accuracy**.
+Real-time violence detection system using **X3D (eXtended Xception 3D)** spatiotemporal model. Analyzes video streams to identify anomalous behaviors with **96.5% accuracy**, as reported in [our paper](https://doi.org/10.1201/9781003682325-60).
 
 ```
 ┌────────────────────────────────────────┐
-│  🎯 96% Accuracy                       │
+│  🎯 96.5% Accuracy                     │
 │  📹 Real-Time CCTV Processing         │
 │  🚨 Instant Alert System              │
 │  🧠 X3D Deep Learning Model           │
@@ -102,7 +102,7 @@ python app.py
 
 ### 🧠 X3D Model
 - Spatiotemporal CNN
-- 96% accuracy
+- 96.5% accuracy
 - Confidence scoring
 - Multi-threaded processing
 
@@ -137,10 +137,9 @@ python app.py
 
 | Metric | Value |
 |--------|-------|
-| **Accuracy** | 96% |
-| **Precision** | 98%+ |
-| **Inference Time** | <100ms |
-| **FPS** | 15-30 (GPU) |
+| **Accuracy** | 96.5% |
+
+Source: [Abnormal activity detection in CCTV systems using X3D model](https://doi.org/10.1201/9781003682325-60), in *Applications of AI in Smart Technologies and Manufacturing*, CRC Press, 2025, pp. 493-504.
 
 ---
 
